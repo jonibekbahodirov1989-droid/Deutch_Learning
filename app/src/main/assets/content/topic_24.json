@@ -1,0 +1,22 @@
+{
+    "id":  24,
+    "title":  "Future plans: `Futur I` with `werden`",
+    "category":  "Tenses",
+    "level":  "B1",
+    "summary":  "Heavy focus on exercises.",
+    "placeholder":  true,
+    "theory_blocks":  [
+                          {
+                              "heading":  "Content coming soon",
+                              "body":  "This is placeholder text. Replace **topic_24.json** with the final theory and exercises.\n\n- Theory blocks support **bold**, *italic*, `highlighted` words, bullet lists, callouts and comparison tables.\n- Exercises support multiple choice, fill-in-the-blank, sentence builder and matching.",
+                              "callout":  {
+                                              "type":  "info",
+                                              "title":  "For the content author",
+                                              "text":  "See CONTENT_GUIDE.md in the project folder for the JSON format."
+                                          }
+                          }
+                      ],
+    "exercises":  [
+
+                  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": 4,
+  "title": "`damit` & `um … zu`",
+  "category": "Connectors",
+  "level": "B1",
+  "summary": "Both express a purpose (*in order to*). The difference is the subject.",
+  "placeholder": true,
+  "theory_blocks": [
+    {
+      "heading": "Same subject or different subject? (mock theory)",
+      "body": "- **Same subject** in both parts → `um … zu` + infinitive (or `damit`).\n- **Different subjects** → only `damit` is possible.",
+      "table_headers": ["Situation", "Example"],
+      "comparison_table": [
+        { "left": "same subject", "right": "Ich lerne Deutsch, **um** in Berlin **zu** studieren." },
+        { "left": "different subjects", "right": "Ich spreche langsam, **damit** du mich verstehst." }
+      ],
+      "callout": { "type": "warning", "text": "With different subjects `um … zu` is wrong: *um du mich zu verstehen* is not German." }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "t4_q1",
+      "type": "multiple_choice",
+      "prompt": "Ich erkläre es noch einmal, ___ du es verstehst.",
+      "options": ["um", "damit", "dass"],
+      "answer": "damit",
+      "explanation": "Different subjects (ich / du) → only `damit`."
+    },
+    {
+      "id": "t4_q2",
+      "type": "matching",
+      "prompt": "Match the sentence halves.",
+      "pairs": [
+        { "left": "Ich spare Geld,", "right": "um ein Auto zu kaufen." },
+        { "left": "Wir sprechen leise,", "right": "damit das Baby schläft." },
+        { "left": "Sie joggt jeden Tag,", "right": "um fit zu bleiben." }
+      ],
+      "explanation": "`um … zu` when the subject stays the same, `damit` when it changes."
+    },
+    {
+      "id": "t4_q3",
+      "type": "sentence_builder",
+      "prompt": "Build the sentence:",
+      "words": ["Er", "fährt", "nach Wien,", "um", "seine Oma", "zu", "besuchen."],
+      "answer": "Er fährt nach Wien, um seine Oma zu besuchen.",
+      "explanation": "`um` … `zu` + infinitive at the end."
+    }
+  ]
+}

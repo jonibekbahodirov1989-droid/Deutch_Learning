@@ -1,0 +1,110 @@
+{
+  "id": 1,
+  "title": "`als` & `immer wenn`",
+  "category": "Connectors",
+  "level": "B1",
+  "summary": "Two ways to say *when* about the past: one single event vs. something that happened again and again.",
+  "placeholder": false,
+  "theory_blocks": [
+    {
+      "heading": "When to use `als` vs. `immer wenn`",
+      "body": "Use `als` for a **single event** or a **single period** in the past.\nUse `immer wenn` (or just `wenn`) for **repeated** events – in the past, present or future.\n\n- Both are subordinating connectors: the conjugated verb goes to the **end** of the clause.\n- If the sentence starts with the `als`/`wenn` clause, the main clause starts with the verb.",
+      "callout": {
+        "type": "tip",
+        "title": "Memory trick",
+        "text": "Ask yourself: *How many times?* Once → `als`. Every time → `immer wenn`."
+      },
+      "table_headers": ["Connector", "Example"],
+      "comparison_table": [
+        { "left": "`als` (once, past)", "right": "Als ich 10 war, wohnte ich in Taschkent." },
+        { "left": "`immer wenn` (repeated)", "right": "Immer wenn es regnet, bleibe ich zu Hause." },
+        { "left": "`wenn` (repeated past)", "right": "Wenn wir Ferien hatten, fuhren wir zu Oma." }
+      ]
+    },
+    {
+      "heading": "Word order",
+      "body": "Subordinate clause → the verb goes to the end. When the clause comes first, it counts as position 1, so the main-clause verb follows immediately.",
+      "examples": [
+        "**Als** ich nach Hause **kam**, **schliefen** alle schon.",
+        "Alle **schliefen** schon, **als** ich nach Hause **kam**.",
+        "**Immer wenn** ich Zeit **habe**, **lese** ich ein Buch."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Common mistake",
+        "text": "Never use `wann` here – `wann` is only for questions: *Wann kommst du?*"
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "t1_q1",
+      "type": "fill_blank",
+      "prompt": "___ ich gestern nach Hause kam, schliefen alle schon.",
+      "answer": "Als",
+      "explanation": "Single event in the past requires `als`."
+    },
+    {
+      "id": "t1_q2",
+      "type": "sentence_builder",
+      "prompt": "Build the sentence:",
+      "words": ["Immer wenn", "ich", "Zeit", "habe,", "lese", "ich", "ein Buch."],
+      "answer": "Immer wenn ich Zeit habe, lese ich ein Buch.",
+      "explanation": "In a subordinate clause with `wenn`, the verb goes to the end."
+    },
+    {
+      "id": "t1_q3",
+      "type": "multiple_choice",
+      "prompt": "___ ich ein Kind war, hatte ich einen Hund.",
+      "options": ["Als", "Wenn", "Wann"],
+      "answer": "Als",
+      "explanation": "Childhood is one single period in the past → `als`."
+    },
+    {
+      "id": "t1_q4",
+      "type": "fill_blank",
+      "prompt": "Immer ___ ich Kopfschmerzen habe, trinke ich viel Wasser.",
+      "answer": "wenn",
+      "word_bank": ["als", "wenn", "wann"],
+      "explanation": "Repeated situation → `immer wenn`."
+    },
+    {
+      "id": "t1_q5",
+      "type": "matching",
+      "prompt": "Match each connector with its rule.",
+      "pairs": [
+        { "left": "`als`", "right": "one event or period in the past" },
+        { "left": "`immer wenn`", "right": "repeated events (any time)" },
+        { "left": "`wann`", "right": "questions only" }
+      ],
+      "explanation": "`als` = once in the past, `(immer) wenn` = every time, `wann` = question word."
+    },
+    {
+      "id": "t1_q6",
+      "type": "multiple_choice",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Als ich in Berlin war, ich habe das Museum besucht.",
+        "Als ich in Berlin war, habe ich das Museum besucht.",
+        "Als ich war in Berlin, habe ich das Museum besucht."
+      ],
+      "answer": "Als ich in Berlin war, habe ich das Museum besucht.",
+      "explanation": "Verb at the end of the `als` clause, then verb first in the main clause."
+    },
+    {
+      "id": "t1_q7",
+      "type": "sentence_builder",
+      "prompt": "Build the sentence:",
+      "words": ["Als", "wir", "in Deutschland", "ankamen,", "war", "es", "sehr kalt."],
+      "answer": "Als wir in Deutschland ankamen, war es sehr kalt.",
+      "explanation": "One arrival in the past → `als`; separable verb `ankommen` goes together at the end."
+    },
+    {
+      "id": "t1_q8",
+      "type": "fill_blank",
+      "prompt": "___ meine Mutter anrief, war ich gerade unter der Dusche. ___ sie anruft, bin ich nie zu Hause!",
+      "answers": ["Als", "Immer wenn|Wenn"],
+      "explanation": "First sentence: one call in the past → `als`. Second: every time → `immer wenn`."
+    }
+  ]
+}

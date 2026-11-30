@@ -1,0 +1,44 @@
+{
+  "id": 2,
+  "title": "`darum`, `daher`, `deswegen`, `deshalb`",
+  "category": "Connectors",
+  "level": "B1",
+  "summary": "Four ways to say *that's why*. They all mean the same and all take position 1 – so the verb comes next.",
+  "placeholder": true,
+  "theory_blocks": [
+    {
+      "heading": "Consequence connectors (mock theory)",
+      "body": "`darum`, `daher`, `deswegen` and `deshalb` introduce a **consequence**.\nThey take **position 1** (or 3) in a main clause, so the verb comes **directly after** them.",
+      "comparison_table": [
+        { "left": "Reason", "right": "Ich bin müde." },
+        { "left": "Consequence", "right": "**Deshalb** gehe ich früh ins Bett." }
+      ],
+      "callout": { "type": "info", "text": "Compare: `weil` sends the verb to the end – *…, weil ich müde bin.*" }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "t2_q1",
+      "type": "fill_blank",
+      "prompt": "Es regnet. ___ nehme ich einen Regenschirm mit.",
+      "answer": "Deshalb|Deswegen|Darum|Daher",
+      "explanation": "Any of the four consequence connectors is correct here."
+    },
+    {
+      "id": "t2_q2",
+      "type": "sentence_builder",
+      "prompt": "Build the sentence:",
+      "words": ["Ich", "habe", "Hunger,", "deshalb", "koche", "ich", "jetzt."],
+      "answer": "Ich habe Hunger, deshalb koche ich jetzt.",
+      "explanation": "After `deshalb` comes the verb, then the subject."
+    },
+    {
+      "id": "t2_q3",
+      "type": "multiple_choice",
+      "prompt": "Which word order is correct?",
+      "options": ["Deswegen ich lerne Deutsch.", "Deswegen lerne ich Deutsch.", "Deswegen Deutsch lerne ich."],
+      "answer": "Deswegen lerne ich Deutsch.",
+      "explanation": "`deswegen` is in position 1 → verb in position 2."
+    }
+  ]
+}

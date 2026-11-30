@@ -1,0 +1,74 @@
+{
+  "tracks": [
+    {
+      "id": "horen_01",
+      "title": "Im Café bestellen",
+      "level": "A2",
+      "description": "A customer orders in a café. (Mock track – add audio/a2_01_cafe.mp3)",
+      "audio_file": "audio/a2_01_cafe.mp3",
+      "transcript": "Guten Tag! Ich möchte gern einen Kaffee und ein Stück Kuchen.\nGern. Möchten Sie den Kaffee mit Milch?\nJa, bitte. Und was kostet das zusammen?\nDas macht sieben Euro fünfzig.",
+      "glossary": {
+        "möchte": "xohlayman / would like",
+        "Stück": "bo'lak / piece",
+        "Kuchen": "pirog / cake",
+        "mit Milch": "sut bilan / with milk",
+        "kostet": "turadi (narxi) / costs",
+        "zusammen": "hammasi bo'lib / altogether"
+      },
+      "questions": [
+        {
+          "id": "h1_q1",
+          "type": "multiple_choice",
+          "prompt": "Was bestellt die Person?",
+          "options": ["Tee und Brot", "Kaffee und Kuchen", "Wasser"],
+          "answer": "Kaffee und Kuchen"
+        },
+        {
+          "id": "h1_q2",
+          "type": "multiple_choice",
+          "prompt": "Wie viel kostet alles zusammen?",
+          "options": ["5,70 €", "7,50 €", "17,50 €"],
+          "answer": "7,50 €",
+          "explanation": "„sieben Euro fünfzig“ = 7,50 €"
+        },
+        {
+          "id": "h1_q3",
+          "type": "fill_blank",
+          "prompt": "Die Person möchte den Kaffee mit ___.",
+          "answer": "Milch",
+          "explanation": "„Möchten Sie den Kaffee mit Milch?“ – „Ja, bitte.“"
+        }
+      ]
+    },
+    {
+      "id": "horen_02",
+      "title": "Am Bahnhof",
+      "level": "A2",
+      "description": "Buying a train ticket. (Mock track – no audio yet)",
+      "audio_file": "audio/a2_02_bahnhof.mp3",
+      "transcript": "Eine Fahrkarte nach München, bitte.\nEinfach oder hin und zurück?\nHin und zurück. Wann fährt der nächste Zug?\nUm zehn Uhr fünfzehn von Gleis drei.",
+      "glossary": {
+        "Fahrkarte": "chipta / ticket",
+        "hin und zurück": "borib-kelish / return trip",
+        "nächste": "keyingi / next",
+        "Gleis": "platforma / platform"
+      },
+      "questions": [
+        {
+          "id": "h2_q1",
+          "type": "multiple_choice",
+          "prompt": "Wohin fährt die Person?",
+          "options": ["Nach Berlin", "Nach München", "Nach Hamburg"],
+          "answer": "Nach München"
+        },
+        {
+          "id": "h2_q2",
+          "type": "multiple_choice",
+          "prompt": "Von welchem Gleis fährt der Zug?",
+          "options": ["Gleis 3", "Gleis 10", "Gleis 15"],
+          "answer": "Gleis 3"
+        }
+      ]
+    }
+  ]
+}
